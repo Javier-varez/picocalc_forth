@@ -17,6 +17,9 @@ add_subdirectory(lcdspi)
 
 add_executable(picocalc_forth
 	main.c
+    forth.S
+    forth.cc
+    debug.cc
 )
 
 target_link_libraries(picocalc_forth

@@ -23,6 +23,7 @@
             gcc-arm-embedded-14
             cmake
             ninja
+            picotool
           ];
         };
 
